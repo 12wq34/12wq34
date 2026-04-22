@@ -1,0 +1,494 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>高级耳机 - 产品详情</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdn.jsdelivr.net/npm/font-awesome@4.7.0/css/font-awesome.min.css" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#0066ff',
+                        accent: '#ff6600',
+                        dark: '#1a1a1a',
+                        light: '#f5f5f5'
+                    },
+                    fontFamily: {
+                        inter: ['Inter', 'sans-serif'],
+                        helvetica: ['Helvetica', 'Arial', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+    <style type="text/tailwindcss">
+        @layer utilities {
+            .text-shadow {
+                text-shadow: 0 2px 4px rgba(0,0,0,0.1);
+            }
+            .bg-gradient-subtle {
+                background: linear-gradient(135deg, rgba(245,245,245,1) 0%, rgba(255,255,255,1) 100%);
+            }
+            .product-image-thumbnail {
+                transition: all 0.3s ease;
+            }
+            .product-image-thumbnail:hover {
+                border-color: primary;
+                transform: scale(1.05);
+            }
+            .tab-active {
+                border-bottom: 2px solid primary;
+                color: primary;
+            }
+        }
+    </style>
+</head>
+<body class="font-inter bg-light text-dark">
+    <!-- 导航栏 -->
+    <header class="header fixed w-full bg-white/90 backdrop-blur-sm z-50 shadow-sm">
+        <div class="container mx-auto px-4 py-4 flex justify-between items-center">
+            <a href="index.html" class="text-2xl font-bold">Brand</a>
+            <nav class="hidden md:flex space-x-8">
+                <a href="index.html" class="font-medium hover:text-primary transition-colors">首页</a>
+                <a href="product-catalog.html" class="font-medium text-primary">产品</a>
+                <a href="index.html#about" class="font-medium hover:text-primary transition-colors">关于我们</a>
+                <a href="index.html#cases" class="font-medium hover:text-primary transition-colors">客户案例</a>
+                <a href="index.html#contact" class="font-medium hover:text-primary transition-colors">联系我们</a>
+            </nav>
+            <div class="flex items-center space-x-4">
+                <div class="relative">
+                    <input type="text" placeholder="搜索产品..." class="px-4 py-2 pl-10 border border-gray-300 rounded-full focus:outline-none focus:ring-2 focus:ring-primary">
+                    <i class="fa fa-search absolute left-3 top-1/2 transform -translate-y-1/2 text-gray-400"></i>
+                </div>
+                <button class="md:hidden hover:text-primary transition-colors" id="mobile-menu-button">
+                    <i class="fa fa-bars text-lg"></i>
+                </button>
+            </div>
+        </div>
+        <!-- 移动端菜单 -->
+        <div class="md:hidden hidden bg-white shadow-lg absolute w-full" id="mobile-menu">
+            <div class="container mx-auto px-4 py-4 flex flex-col space-y-4">
+                <a href="index.html" class="font-medium hover:text-primary transition-colors py-2">首页</a>
+                <a href="product-catalog.html" class="font-medium text-primary">产品</a>
+                <a href="index.html#about" class="font-medium hover:text-primary transition-colors py-2">关于我们</a>
+                <a href="index.html#cases" class="font-medium hover:text-primary transition-colors py-2">客户案例</a>
+                <a href="index.html#contact" class="font-medium hover:text-primary transition-colors py-2">联系我们</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- 主内容区域 -->
+    <main class="pt-24 pb-16">
+        <!-- 产品面包屑 -->
+        <section class="bg-white py-4">
+            <div class="container mx-auto px-4">
+                <div class="flex items-center text-sm text-gray-500">
+                    <a href="index.html" class="hover:text-primary">首页</a>
+                    <i class="fa fa-angle-right mx-2"></i>
+                    <a href="product-catalog.html" class="hover:text-primary">产品</a>
+                    <i class="fa fa-angle-right mx-2"></i>
+                    <a href="#" class="hover:text-primary">系列一</a>
+                    <i class="fa fa-angle-right mx-2"></i>
+                    <span class="text-dark">高级耳机</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- 产品详情 -->
+        <section class="py-8 bg-white">
+            <div class="container mx-auto px-4">
+                <div class="flex flex-col lg:flex-row gap-12">
+                    <!-- 产品图片 -->
+                    <div class="lg:w-1/2">
+                        <div class="mb-6">
+                            <img src="https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=high%20end%20headphones%20with%20metal%20grill%20and%20black%20headband%20on%20gray%20background%2C%20professional%20product%20photography%2C%20dramatic%20lighting&image_size=landscape_4_3" alt="高级耳机" class="w-full h-96 object-contain bg-light rounded-xl">
+                        </div>
+                        <div class="grid grid-cols-4 gap-4">
+                            <div class="product-image-thumbnail border-2 border-primary rounded-lg overflow-hidden">
+                                <img src="https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=high%20end%20headphones%20with%20metal%20grill%20and%20black%20headband%20on%20gray%20background%2C%20professional%20product%20photography%2C%20dramatic%20lighting&image_size=square" alt="高级耳机" class="w-full h-24 object-cover">
+                            </div>
+                            <div class="product-image-thumbnail border-2 border-gray-200 rounded-lg overflow-hidden">
+                                <img src="https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=headphones%20side%20view%20on%20white%20background%2C%20professional%20product%20photography&image_size=square" alt="产品图2" class="w-full h-24 object-cover">
+                            </div>
+                            <div class="product-image-thumbnail border-2 border-gray-200 rounded-lg overflow-hidden">
+                                <img src="https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=headphones%20folded%20on%20white%20background%2C%20professional%20product%20photography&image_size=square" alt="产品图3" class="w-full h-24 object-cover">
+                            </div>
+                            <div class="product-image-thumbnail border-2 border-gray-200 rounded-lg overflow-hidden">
+                                <img src="https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=headphones%20with%20case%20on%20white%20background%2C%20professional%20product%20photography&image_size=square" alt="产品图4" class="w-full h-24 object-cover">
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 产品信息 -->
+                    <div class="lg:w-1/2">
+                        <h1 class="text-3xl md:text-4xl font-light mb-4">高级耳机</h1>
+                        <p class="text-gray-500 mb-6">型号：EH-1000</p>
+                        <div class="mb-6">
+                            <span class="text-3xl font-medium mr-4">¥2999</span>
+                            <span class="text-gray-400 line-through">¥3999</span>
+                        </div>
+                        <div class="mb-6">
+                            <h3 class="font-medium mb-3">颜色选择</h3>
+                            <div class="flex space-x-4">
+                                <button class="w-10 h-10 bg-black rounded-full border-2 border-primary"></button>
+                                <button class="w-10 h-10 bg-white border border-gray-300 rounded-full"></button>
+                                <button class="w-10 h-10 bg-gray-500 rounded-full border-2 border-transparent"></button>
+                                <button class="w-10 h-10 bg-blue-500 rounded-full border-2 border-transparent"></button>
+                            </div>
+                        </div>
+                        <div class="mb-8">
+                            <h3 class="font-medium mb-3">核心卖点</h3>
+                            <ul class="space-y-2">
+                                <li class="flex items-start">
+                                    <i class="fa fa-check text-primary mt-1 mr-3"></i>
+                                    <span>主动降噪技术，有效隔绝外界噪音</span>
+                                </li>
+                                <li class="flex items-start">
+                                    <i class="fa fa-check text-primary mt-1 mr-3"></i>
+                                    <span>高清音质，沉浸式听觉体验</span>
+                                </li>
+                                <li class="flex items-start">
+                                    <i class="fa fa-check text-primary mt-1 mr-3"></i>
+                                    <span>无线蓝牙5.0连接，稳定传输</span>
+                                </li>
+                                <li class="flex items-start">
+                                    <i class="fa fa-check text-primary mt-1 mr-3"></i>
+                                    <span>30小时超长续航，满足日常使用</span>
+                                </li>
+                                <li class="flex items-start">
+                                    <i class="fa fa-check text-primary mt-1 mr-3"></i>
+                                    <span>舒适佩戴设计，适合长时间使用</span>
+                                </li>
+                            </ul>
+                        </div>
+                        <div class="flex flex-col sm:flex-row gap-4 mb-8">
+                            <a href="#" class="flex-1 py-3 bg-primary text-white rounded-lg font-medium hover:bg-primary/90 transition-colors text-center">
+                                <i class="fa fa-shopping-cart mr-2"></i> 加入购物车
+                            </a>
+                            <a href="#" class="flex-1 py-3 border border-primary text-primary rounded-lg font-medium hover:bg-primary/5 transition-colors text-center">
+                                <i class="fa fa-envelope mr-2"></i> 索取报价
+                            </a>
+                        </div>
+                        <div class="flex items-center space-x-6">
+                            <button class="flex items-center text-gray-600 hover:text-primary transition-colors">
+                                <i class="fa fa-heart-o mr-2"></i> 收藏
+                            </button>
+                            <button class="flex items-center text-gray-600 hover:text-primary transition-colors">
+                                <i class="fa fa-share-alt mr-2"></i> 分享
+                            </button>
+                            <button class="flex items-center text-gray-600 hover:text-primary transition-colors">
+                                <i class="fa fa-question-circle mr-2"></i> 咨询
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 产品详情标签页 -->
+        <section class="py-12 bg-light">
+            <div class="container mx-auto px-4">
+                <div class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <!-- 标签页导航 -->
+                    <div class="border-b border-gray-200">
+                        <div class="flex overflow-x-auto scrollbar-hide">
+                            <button class="tab-active px-8 py-4 font-medium whitespace-nowrap">产品详情</button>
+                            <button class="px-8 py-4 font-medium text-gray-500 hover:text-primary whitespace-nowrap">技术参数</button>
+                            <button class="px-8 py-4 font-medium text-gray-500 hover:text-primary whitespace-nowrap">使用场景</button>
+                            <button class="px-8 py-4 font-medium text-gray-500 hover:text-primary whitespace-nowrap">可选配件</button>
+                            <button class="px-8 py-4 font-medium text-gray-500 hover:text-primary whitespace-nowrap">下载资料</button>
+                        </div>
+                    </div>
+
+                    <!-- 标签页内容 -->
+                    <div class="p-8">
+                        <!-- 产品详情 -->
+                        <div class="tab-content active">
+                            <div class="space-y-6">
+                                <p class="text-gray-600">高级耳机 EH-1000 是我们最新推出的旗舰级音频产品，采用先进的主动降噪技术，能够有效隔绝外界噪音，为您提供纯净的听觉体验。</p>
+                                <p class="text-gray-600">耳机采用高品质驱动单元，提供清晰、平衡的音质，无论是听音乐、看电影还是打电话，都能获得出色的音效表现。</p>
+                                <p class="text-gray-600">设计方面，我们注重舒适佩戴体验，采用人体工学设计，长时间佩戴也不会感到不适。同时，耳机支持无线蓝牙5.0连接，传输稳定，延迟低。</p>
+                                <p class="text-gray-600">电池续航方面，一次充电可使用长达30小时，满足您的日常使用需求。此外，耳机还支持快速充电，充电10分钟即可使用2小时。</p>
+                                <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mt-8">
+                                    <img src="https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=person%20wearing%20headphones%20in%20office%2C%20professional%20photography&image_size=landscape_4_3" alt="使用场景1" class="w-full rounded-lg">
+                                    <img src="https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=person%20wearing%20headphones%20on%20commute%2C%20professional%20photography&image_size=landscape_4_3" alt="使用场景2" class="w-full rounded-lg">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 相关产品 -->
+        <section class="py-12 bg-white">
+            <div class="container mx-auto px-4">
+                <h2 class="text-2xl md:text-3xl font-light mb-8">相关产品</h2>
+                <div class="grid grid-cols-1 md:grid-cols-4 gap-6">
+                    <!-- 相关产品1 -->
+                    <div class="bg-white rounded-xl overflow-hidden shadow-sm border border-gray-100">
+                        <div class="relative">
+                            <img src="https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=wireless%20earbuds%20on%20white%20background%2C%20professional%20product%20photography&image_size=square" alt="相关产品1" class="w-full h-48 object-cover">
+                        </div>
+                        <div class="p-4">
+                            <h3 class="text-lg font-medium mb-1">真无线耳机</h3>
+                            <p class="text-gray-500 text-sm mb-2">型号：EW-1000</p>
+                            <div class="flex justify-between items-center">
+                                <span class="text-lg font-medium">¥1299</span>
+                                <a href="#" class="text-primary hover:underline">查看详情</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 相关产品2 -->
+                    <div class="bg-white rounded-xl overflow-hidden shadow-sm border border-gray-100">
+                        <div class="relative">
+                            <img src="https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=headphone%20amplifier%20on%20white%20background%2C%20professional%20product%20photography&image_size=square" alt="相关产品2" class="w-full h-48 object-cover">
+                        </div>
+                        <div class="p-4">
+                            <h3 class="text-lg font-medium mb-1">耳机放大器</h3>
+                            <p class="text-gray-500 text-sm mb-2">型号：HA-2000</p>
+                            <div class="flex justify-between items-center">
+                                <span class="text-lg font-medium">¥1999</span>
+                                <a href="#" class="text-primary hover:underline">查看详情</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 相关产品3 -->
+                    <div class="bg-white rounded-xl overflow-hidden shadow-sm border border-gray-100">
+                        <div class="relative">
+                            <img src="https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=headphone%20case%20on%20white%20background%2C%20professional%20product%20photography&image_size=square" alt="相关产品3" class="w-full h-48 object-cover">
+                        </div>
+                        <div class="p-4">
+                            <h3 class="text-lg font-medium mb-1">耳机保护盒</h3>
+                            <p class="text-gray-500 text-sm mb-2">型号：HC-3000</p>
+                            <div class="flex justify-between items-center">
+                                <span class="text-lg font-medium">¥299</span>
+                                <a href="#" class="text-primary hover:underline">查看详情</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 相关产品4 -->
+                    <div class="bg-white rounded-xl overflow-hidden shadow-sm border border-gray-100">
+                        <div class="relative">
+                            <img src="https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=audio%20cable%20on%20white%20background%2C%20professional%20product%20photography&image_size=square" alt="相关产品4" class="w-full h-48 object-cover">
+                        </div>
+                        <div class="p-4">
+                            <h3 class="text-lg font-medium mb-1">音频线缆</h3>
+                            <p class="text-gray-500 text-sm mb-2">型号：AC-4000</p>
+                            <div class="flex justify-between items-center">
+                                <span class="text-lg font-medium">¥199</span>
+                                <a href="#" class="text-primary hover:underline">查看详情</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 客户评价 -->
+        <section class="py-12 bg-light">
+            <div class="container mx-auto px-4">
+                <h2 class="text-2xl md:text-3xl font-light mb-8">客户评价</h2>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                    <!-- 评价1 -->
+                    <div class="bg-white p-6 rounded-xl shadow-sm">
+                        <div class="flex items-center mb-4">
+                            <div class="text-yellow-400 flex">
+                                <i class="fa fa-star"></i>
+                                <i class="fa fa-star"></i>
+                                <i class="fa fa-star"></i>
+                                <i class="fa fa-star"></i>
+                                <i class="fa fa-star"></i>
+                            </div>
+                            <span class="ml-2 text-gray-500">5.0</span>
+                        </div>
+                        <p class="text-gray-600 mb-4">音质非常出色，主动降噪效果明显，佩戴舒适，续航也很给力。值得购买！</p>
+                        <div class="flex items-center">
+                            <div class="w-10 h-10 bg-gray-200 rounded-full flex items-center justify-center mr-3">
+                                <span class="font-medium">张</span>
+                            </div>
+                            <div>
+                                <p class="font-medium">张先生</p>
+                                <p class="text-sm text-gray-500">2026-04-15</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 评价2 -->
+                    <div class="bg-white p-6 rounded-xl shadow-sm">
+                        <div class="flex items-center mb-4">
+                            <div class="text-yellow-400 flex">
+                                <i class="fa fa-star"></i>
+                                <i class="fa fa-star"></i>
+                                <i class="fa fa-star"></i>
+                                <i class="fa fa-star"></i>
+                                <i class="fa fa-star-half-o"></i>
+                            </div>
+                            <span class="ml-2 text-gray-500">4.5</span>
+                        </div>
+                        <p class="text-gray-600 mb-4">整体表现不错，降噪效果很好，音质清晰。唯一的小缺点是价格稍高，但一分钱一分货。</p>
+                        <div class="flex items-center">
+                            <div class="w-10 h-10 bg-gray-200 rounded-full flex items-center justify-center mr-3">
+                                <span class="font-medium">李</span>
+                            </div>
+                            <div>
+                                <p class="font-medium">李女士</p>
+                                <p class="text-sm text-gray-500">2026-04-10</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 评价3 -->
+                    <div class="bg-white p-6 rounded-xl shadow-sm">
+                        <div class="flex items-center mb-4">
+                            <div class="text-yellow-400 flex">
+                                <i class="fa fa-star"></i>
+                                <i class="fa fa-star"></i>
+                                <i class="fa fa-star"></i>
+                                <i class="fa fa-star"></i>
+                                <i class="fa fa-star"></i>
+                            </div>
+                            <span class="ml-2 text-gray-500">5.0</span>
+                        </div>
+                        <p class="text-gray-600 mb-4">超出预期的产品，无论是外观设计还是音质表现都非常出色。客服也很专业，有问必答。</p>
+                        <div class="flex items-center">
+                            <div class="w-10 h-10 bg-gray-200 rounded-full flex items-center justify-center mr-3">
+                                <span class="font-medium">王</span>
+                            </div>
+                            <div>
+                                <p class="font-medium">王先生</p>
+                                <p class="text-sm text-gray-500">2026-04-05</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 联系销售 -->
+        <section class="py-12 bg-primary text-white">
+            <div class="container mx-auto px-4 text-center">
+                <h2 class="text-2xl md:text-3xl font-light mb-4">需要更多信息？</h2>
+                <p class="mb-8 max-w-2xl mx-auto">我们的销售团队随时准备为您提供详细的产品信息和报价</p>
+                <a href="index.html#contact" class="px-8 py-3 bg-white text-primary rounded-full font-medium hover:bg-gray-100 transition-colors inline-block">
+                    联系销售
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <!-- 页脚 -->
+    <footer class="bg-dark text-white py-12">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div>
+                    <h3 class="text-xl font-medium mb-4">Brand</h3>
+                    <p class="text-gray-400 mb-4">创造融合美学与功能的优质产品</p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-gray-400 hover:text-white transition-colors">
+                            <i class="fa fa-weixin"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white transition-colors">
+                            <i class="fa fa-weibo"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white transition-colors">
+                            <i class="fa fa-linkedin"></i>
+                        </a>
+                    </div>
+                </div>
+                <div>
+                    <h4 class="font-medium mb-4">产品</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors">系列一</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors">系列二</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors">系列三</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors">配件</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-medium mb-4">关于我们</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors">公司简介</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors">团队</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors">新闻</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors">加入我们</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-medium mb-4">支持</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors">常见问题</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors">技术支持</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors">保修政策</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors">联系我们</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 mt-12 pt-8 text-center text-gray-400">
+                <p>&copy; 2026 Brand. 保留所有权利。</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script>
+        // 移动端菜单切换
+        document.getElementById('mobile-menu-button').addEventListener('click', function() {
+            const mobileMenu = document.getElementById('mobile-menu');
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // 标签页切换
+        const tabButtons = document.querySelectorAll('.border-b button');
+        tabButtons.forEach(button => {
+            button.addEventListener('click', function() {
+                // 移除所有标签页的激活状态
+                tabButtons.forEach(btn => {
+                    btn.classList.remove('tab-active');
+                    btn.classList.add('text-gray-500');
+                });
+                // 添加当前标签页的激活状态
+                this.classList.add('tab-active');
+                this.classList.remove('text-gray-500');
+            });
+        });
+
+        // 产品图片切换
+        const thumbnails = document.querySelectorAll('.product-image-thumbnail');
+        const mainImage = document.querySelector('.mb-6 img');
+        thumbnails.forEach(thumbnail => {
+            thumbnail.addEventListener('click', function() {
+                // 移除所有缩略图的激活状态
+                thumbnails.forEach(thumb => {
+                    thumb.classList.remove('border-primary');
+                    thumb.classList.add('border-gray-200');
+                });
+                // 添加当前缩略图的激活状态
+                this.classList.add('border-primary');
+                this.classList.remove('border-gray-200');
+                // 更新主图片
+                const imageSrc = this.querySelector('img').src;
+                mainImage.src = imageSrc;
+            });
+        });
+
+        // 导航栏滚动效果
+        window.addEventListener('scroll', function() {
+            const header = document.querySelector('.header');
+            if (window.scrollY > 50) {
+                header.classList.add('py-2');
+                header.classList.remove('py-4');
+            } else {
+                header.classList.add('py-4');
+                header.classList.remove('py-2');
+            }
+        });
+    </script>
+</body>
+</html>

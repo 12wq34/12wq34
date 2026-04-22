@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>关于我们 - 产品展示网站</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdn.jsdelivr.net/npm/font-awesome@4.7.0/css/font-awesome.min.css" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#0066ff',
+                        accent: '#ff6600',
+                        dark: '#1a1a1a',
+                        light: '#f5f5f5'
+                    },
+                    fontFamily: {
+                        inter: ['Inter', 'sans-serif'],
+                        helvetica: ['Helvetica', 'Arial', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+    <style type="text/tailwindcss">
+        @layer utilities {
+            .text-shadow {
+                text-shadow: 0 2px 4px rgba(0,0,0,0.1);
+            }
+            .bg-gradient-subtle {
+                background: linear-gradient(135deg, rgba(245,245,245,1) 0%, rgba(255,255,255,1) 100%);
+            }
+        }
+    </style>
+</head>
+<body class="font-inter bg-light text-dark">
+    <!-- 导航栏 -->
+    <header class="header fixed w-full bg-white/90 backdrop-blur-sm z-50 shadow-sm">
+        <div class="container mx-auto px-4 py-4 flex justify-between items-center">
+            <a href="index.html" class="text-2xl font-bold">Brand</a>
+            <nav class="hidden md:flex space-x-8">
+                <a href="index.html" class="font-medium hover:text-primary transition-colors">首页</a>
+                <a href="product-catalog.html" class="font-medium hover:text-primary transition-colors">产品</a>
+                <a href="about.html" class="font-medium text-primary">关于我们</a>
+                <a href="index.html#cases" class="font-medium hover:text-primary transition-colors">客户案例</a>
+                <a href="index.html#contact" class="font-medium hover:text-primary transition-colors">联系我们</a>
+            </nav>
+            <div class="flex items-center space-x-4">
+                <div class="relative">
+                    <input type="text" placeholder="搜索产品..." class="px-4 py-2 pl-10 border border-gray-300 rounded-full focus:outline-none focus:ring-2 focus:ring-primary">
+                    <i class="fa fa-search absolute left-3 top-1/2 transform -translate-y-1/2 text-gray-400"></i>
+                </div>
+                <button class="md:hidden hover:text-primary transition-colors" id="mobile-menu-button">
+                    <i class="fa fa-bars text-lg"></i>
+                </button>
+            </div>
+        </div>
+        <!-- 移动端菜单 -->
+        <div class="md:hidden hidden bg-white shadow-lg absolute w-full" id="mobile-menu">
+            <div class="container mx-auto px-4 py-4 flex flex-col space-y-4">
+                <a href="index.html" class="font-medium hover:text-primary transition-colors py-2">首页</a>
+                <a href="product-catalog.html" class="font-medium hover:text-primary transition-colors py-2">产品</a>
+                <a href="about.html" class="font-medium text-primary">关于我们</a>
+                <a href="index.html#cases" class="font-medium hover:text-primary transition-colors py-2">客户案例</a>
+                <a href="index.html#contact" class="font-medium hover:text-primary transition-colors py-2">联系我们</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- 主内容区域 -->
+    <main class="pt-24 pb-16">
+        <!-- 页面标题 -->
+        <section class="bg-white py-12">
+            <div class="container mx-auto px-4">
+                <h1 class="text-3xl md:text-4xl font-light mb-4">关于我们</h1>
+                <p class="text-gray-600">了解我们的品牌故事、使命愿景和核心价值观</p>
+            </div>
+        </section>
+
+        <!-- 品牌故事 -->
+        <section class="py-16 bg-light">
+            <div class="container mx-auto px-4">
+                <div class="flex flex-col md:flex-row items-center gap-12">
+                    <div class="md:w-1/2">
+                        <img src="https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=modern%20design%20studio%20with%20minimal%20aesthetic%2C%20professional%20photography&image_size=landscape_4_3" alt="品牌故事" class="w-full rounded-xl shadow-lg">
+                    </div>
+                    <div class="md:w-1/2">
+                        <h2 class="text-2xl md:text-3xl font-light mb-6">品牌故事</h2>
+                        <p class="text-gray-600 mb-4">Brand 成立于2010年，是一家专注于设计和制造高品质科技产品的公司。我们的使命是通过创新设计和精湛工艺，为用户带来卓越的使用体验。</p>
+                        <p class="text-gray-600 mb-4">自成立以来，我们始终坚持以用户为中心的设计理念，不断突破技术边界，打造兼具实用性和美观性的产品。我们相信，好的设计应该是简洁、实用且美观的。</p>
+                        <p class="text-gray-600 mb-6">我们的团队由一群充满激情和创造力的设计师、工程师和营销专家组成，他们致力于将最新的技术和设计趋势融入到我们的产品中。</p>
+                        <a href="#" class="text-primary font-medium hover:underline">了解更多</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 使命愿景 -->
+        <section class="py-16 bg-white">
+            <div class="container mx-auto px-4">
+                <div class="text-center mb-12">
+                    <h2 class="text-2xl md:text-3xl font-light mb-4">我们的使命与愿景</h2>
+                    <p class="text-gray-600 max-w-2xl mx-auto">我们致力于通过创新设计和优质产品，改善人们的生活和工作方式</p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <!-- 使命 -->
+                    <div class="bg-light p-8 rounded-xl shadow-sm text-center">
+                        <div class="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center mx-auto mb-6">
+                            <i class="fa fa-compass text-2xl text-primary"></i>
+                        </div>
+                        <h3 class="text-xl font-medium mb-4">我们的使命</h3>
+                        <p class="text-gray-600">通过创新设计和精湛工艺，为用户提供高品质、高性能的科技产品，改善人们的生活和工作方式。</p>
+                    </div>
+
+                    <!-- 愿景 -->
+                    <div class="bg-light p-8 rounded-xl shadow-sm text-center">
+                        <div class="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center mx-auto mb-6">
+                            <i class="fa fa-eye text-2xl text-primary"></i>
+                        </div>
+                        <h3 class="text-xl font-medium mb-4">我们的愿景</h3>
+                        <p class="text-gray-600">成为全球领先的科技产品设计和制造商，以创新和品质引领行业发展，为用户创造更美好的未来。</p>
+                    </div>
+
+                    <!-- 价值观 -->
+                    <div class="bg-light p-8 rounded-xl shadow-sm text-center">
+                        <div class="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center mx-auto mb-6">
+                            <i class="fa fa-heart text-2xl text-primary"></i>
+                        </div>
+                        <h3 class="text-xl font-medium mb-4">核心价值观</h3>
+                        <p class="text-gray-600">创新、品质、用户至上、诚信、团队合作。我们相信，只有坚持这些价值观，才能创造出真正优秀的产品。</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 团队介绍 -->
+        <section class="py-16 bg-light">
+            <div class="container mx-auto px-4">
+                <div class="text-center mb-12">
+                    <h2 class="text-2xl md:text-3xl font-light mb-4">我们的团队</h2>
+                    <p class="text-gray-600 max-w-2xl mx-auto">由一群充满激情和创造力的专业人士组成</p>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+                    <!-- 团队成员1 -->
+                    <div class="bg-white p-6 rounded-xl shadow-sm text-center">
+                        <div class="w-32 h-32 bg-gray-200 rounded-full mx-auto mb-4 flex items-center justify-center">
+                            <span class="text-3xl font-medium">张</span>
+                        </div>
+                        <h3 class="text-lg font-medium mb-1">张总</h3>
+                        <p class="text-gray-500 mb-3">创始人 & CEO</p>
+                        <p class="text-gray-600 text-sm">拥有15年科技行业经验，曾任职于多家国际知名科技公司。</p>
+                    </div>
+
+                    <!-- 团队成员2 -->
+                    <div class="bg-white p-6 rounded-xl shadow-sm text-center">
+                        <div class="w-32 h-32 bg-gray-200 rounded-full mx-auto mb-4 flex items-center justify-center">
+                            <span class="text-3xl font-medium">李</span>
+                        </div>
+                        <h3 class="text-lg font-medium mb-1">李工</h3>
+                        <p class="text-gray-500 mb-3">技术总监</p>
+                        <p class="text-gray-600 text-sm">电子工程博士，专注于音频和无线技术研发。</p>
+                    </div>
+
+                    <!-- 团队成员3 -->
+                    <div class="bg-white p-6 rounded-xl shadow-sm text-center">
+                        <div class="w-32 h-32 bg-gray-200 rounded-full mx-auto mb-4 flex items-center justify-center">
+                            <span class="text-3xl font-medium">王</span>
+                        </div>
+                        <h3 class="text-lg font-medium mb-1">王设计师</h3>
+                        <p class="text-gray-500 mb-3">设计总监</p>
+                        <p class="text-gray-600 text-sm">国际知名设计师，曾获得多项设计大奖。</p>
+                    </div>
+
+                    <!-- 团队成员4 -->
+                    <div class="bg-white p-6 rounded-xl shadow-sm text-center">
+                        <div class="w-32 h-32 bg-gray-200 rounded-full mx-auto mb-4 flex items-center justify-center">
+                            <span class="text-3xl font-medium">赵</span>
+                        </div>
+                        <h3 class="text-lg font-medium mb-1">赵经理</h3>
+                        <p class="text-gray-500 mb-3">市场总监</p>
+                        <p class="text-gray-600 text-sm">拥有丰富的市场营销和品牌推广经验。</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 资质认证 -->
+        <section class="py-16 bg-white">
+            <div class="container mx-auto px-4">
+                <div class="text-center mb-12">
+                    <h2 class="text-2xl md:text-3xl font-light mb-4">资质与认证</h2>
+                    <p class="text-gray-600 max-w-2xl mx-auto">我们通过了多项国际认证，确保产品质量和安全性</p>
+                </div>
+
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-8">
+                    <div class="bg-light p-6 rounded-lg shadow-sm flex items-center justify-center h-32">
+                        <span class="text-xl font-medium">ISO 9001</span>
+                    </div>
+                    <div class="bg-light p-6 rounded-lg shadow-sm flex items-center justify-center h-32">
+                        <span class="text-xl font-medium">CE</span>
+                    </div>
+                    <div class="bg-light p-6 rounded-lg shadow-sm flex items-center justify-center h-32">
+                        <span class="text-xl font-medium">RoHS</span>
+                    </div>
+                    <div class="bg-light p-6 rounded-lg shadow-sm flex items-center justify-center h-32">
+                        <span class="text-xl font-medium">FCC</span>
+                    </div>
+                    <div class="bg-light p-6 rounded-lg shadow-sm flex items-center justify-center h-32">
+                        <span class="text-xl font-medium">UL</span>
+                    </div>
+                    <div class="bg-light p-6 rounded-lg shadow-sm flex items-center justify-center h-32">
+                        <span class="text-xl font-medium">CCC</span>
+                    </div>
+                    <div class="bg-light p-6 rounded-lg shadow-sm flex items-center justify-center h-32">
+                        <span class="text-xl font-medium">GS</span>
+                    </div>
+                    <div class="bg-light p-6 rounded-lg shadow-sm flex items-center justify-center h-32">
+                        <span class="text-xl font-medium">PSE</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 合作伙伴 -->
+        <section class="py-16 bg-light">
+            <div class="container mx-auto px-4">
+                <div class="text-center mb-12">
+                    <h2 class="text-2xl md:text-3xl font-light mb-4">合作伙伴</h2>
+                    <p class="text-gray-600 max-w-2xl mx-auto">我们与行业内的领先企业建立了长期稳定的合作关系</p>
+                </div>
+
+                <div class="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-6 gap-8">
+                    <div class="bg-white p-6 rounded-lg shadow-sm flex items-center justify-center h-24">
+                        <span class="text-lg font-medium">合作伙伴1</span>
+                    </div>
+                    <div class="bg-white p-6 rounded-lg shadow-sm flex items-center justify-center h-24">
+                        <span class="text-lg font-medium">合作伙伴2</span>
+                    </div>
+                    <div class="bg-white p-6 rounded-lg shadow-sm flex items-center justify-center h-24">
+                        <span class="text-lg font-medium">合作伙伴3</span>
+                    </div>
+                    <div class="bg-white p-6 rounded-lg shadow-sm flex items-center justify-center h-24">
+                        <span class="text-lg font-medium">合作伙伴4</span>
+                    </div>
+                    <div class="bg-white p-6 rounded-lg shadow-sm flex items-center justify-center h-24">
+                        <span class="text-lg font-medium">合作伙伴5</span>
+                    </div>
+                    <div class="bg-white p-6 rounded-lg shadow-sm flex items-center justify-center h-24">
+                        <span class="text-lg font-medium">合作伙伴6</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 新闻动态 -->
+        <section class="py-16 bg-white">
+            <div class="container mx-auto px-4">
+                <div class="text-center mb-12">
+                    <h2 class="text-2xl md:text-3xl font-light mb-4">新闻动态</h2>
+                    <p class="text-gray-600 max-w-2xl mx-auto">了解我们的最新动态和行业资讯</p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <!-- 新闻1 -->
+                    <div class="bg-light rounded-xl overflow-hidden shadow-sm">
+                        <img src="https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=product%20launch%20event%2C%20professional%20photography&image_size=landscape_4_3" alt="新闻1" class="w-full h-48 object-cover">
+                        <div class="p-6">
+                            <p class="text-gray-500 text-sm mb-2">2026-04-20</p>
+                            <h3 class="text-xl font-medium mb-3">新品发布会成功举办</h3>
+                            <p class="text-gray-600 mb-4">我们成功举办了2026年新品发布会，推出了多款全新产品，受到了行业和媒体的广泛关注。</p>
+                            <a href="#" class="text-primary font-medium hover:underline">阅读更多</a>
+                        </div>
+                    </div>
+
+                    <!-- 新闻2 -->
+                    <div class="bg-light rounded-xl overflow-hidden shadow-sm">
+                        <img src="https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=trade%20show%20exhibition%2C%20professional%20photography&image_size=landscape_4_3" alt="新闻2" class="w-full h-48 object-cover">
+                        <div class="p-6">
+                            <p class="text-gray-500 text-sm mb-2">2026-04-15</p>
+                            <h3 class="text-xl font-medium mb-3">参加国际电子展</h3>
+                            <p class="text-gray-600 mb-4">我们参加了2026年国际电子展，展示了我们的最新产品和技术，获得了众多好评。</p>
+                            <a href="#" class="text-primary font-medium hover:underline">阅读更多</a>
+                        </div>
+                    </div>
+
+                    <!-- 新闻3 -->
+                    <div class="bg-light rounded-xl overflow-hidden shadow-sm">
+                        <img src="https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=award%20ceremony%2C%20professional%20photography&image_size=landscape_4_3" alt="新闻3" class="w-full h-48 object-cover">
+                        <div class="p-6">
+                            <p class="text-gray-500 text-sm mb-2">2026-04-10</p>
+                            <h3 class="text-xl font-medium mb-3">获得设计大奖</h3>
+                            <p class="text-gray-600 mb-4">我们的产品设计获得了国际设计大奖，这是对我们设计理念和创新能力的肯定。</p>
+                            <a href="#" class="text-primary font-medium hover:underline">阅读更多</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="text-center mt-12">
+                    <a href="#" class="px-8 py-3 border border-primary text-primary rounded-full font-medium hover:bg-primary/5 transition-colors inline-block">查看更多新闻</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- 联系我们 -->
+        <section class="py-16 bg-primary text-white">
+            <div class="container mx-auto px-4 text-center">
+                <h2 class="text-2xl md:text-3xl font-light mb-4">加入我们</h2>
+                <p class="mb-8 max-w-2xl mx-auto">我们欢迎有才华、有激情的人才加入我们的团队，一起创造更美好的未来</p>
+                <a href="index.html#contact" class="px-8 py-3 bg-white text-primary rounded-full font-medium hover:bg-gray-100 transition-colors inline-block">
+                    联系我们
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <!-- 页脚 -->
+    <footer class="bg-dark text-white py-12">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div>
+                    <h3 class="text-xl font-medium mb-4">Brand</h3>
+                    <p class="text-gray-400 mb-4">创造融合美学与功能的优质产品</p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-gray-400 hover:text-white transition-colors">
+                            <i class="fa fa-weixin"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white transition-colors">
+                            <i class="fa fa-weibo"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white transition-colors">
+                            <i class="fa fa-linkedin"></i>
+                        </a>
+                    </div>
+                </div>
+                <div>
+                    <h4 class="font-medium mb-4">产品</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors">系列一</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors">系列二</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors">系列三</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors">配件</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-medium mb-4">关于我们</h4>
+                    <ul class="space-y-2">
+                        <li><a href="about.html" class="text-gray-400 hover:text-white transition-colors">公司简介</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors">团队</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors">新闻</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors">加入我们</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-medium mb-4">支持</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors">常见问题</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors">技术支持</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors">保修政策</a></li>
+                        <li><a href="index.html#contact" class="text-gray-400 hover:text-white transition-colors">联系我们</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 mt-12 pt-8 text-center text-gray-400">
+                <p>&copy; 2026 Brand. 保留所有权利。</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script>
+        // 移动端菜单切换
+        document.getElementById('mobile-menu-button').addEventListener('click', function() {
+            const mobileMenu = document.getElementById('mobile-menu');
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // 导航栏滚动效果
+        window.addEventListener('scroll', function() {
+            const header = document.querySelector('.header');
+            if (window.scrollY > 50) {
+                header.classList.add('py-2');
+                header.classList.remove('py-4');
+            } else {
+                header.classList.add('py-4');
+                header.classList.remove('py-2');
+            }
+        });
+    </script>
+</body>
+</html>

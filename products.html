@@ -1,0 +1,506 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>产品目录 - 高端产品展示</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="header">
+        <nav class="nav">
+            <div class="logo">BRAND</div>
+            <ul class="nav-menu">
+                <li><a href="index.html">首页</a></li>
+                <li><a href="products.html" class="active">产品目录</a></li>
+                <li><a href="index.html#about">关于我们</a></li>
+                <li><a href="index.html#cases">客户案例</a></li>
+                <li><a href="index.html#news">新闻动态</a></li>
+                <li><a href="index.html#contact">联系我们</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="search-btn">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="11" cy="11" r="8"></circle>
+                        <path d="m21 21-4.35-4.35"></path>
+                    </svg>
+                </button>
+                <a href="index.html#contact" class="btn-primary">联系销售</a>
+            </div>
+        </nav>
+    </header>
+
+    <main class="products-page">
+        <section class="page-header">
+            <div class="container">
+                <h1 class="page-title">产品目录</h1>
+                <p class="page-subtitle">探索我们的全线产品，找到最适合您的解决方案</p>
+            </div>
+        </section>
+
+        <section class="products-filter-section">
+            <div class="container">
+                <div class="filter-sidebar">
+                    <div class="filter-group">
+                        <h3 class="filter-title">产品系列</h3>
+                        <div class="filter-options">
+                            <label class="filter-option">
+                                <input type="checkbox" value="pro" checked>
+                                <span>旗舰系列 Pro</span>
+                                <span class="filter-count">(5)</span>
+                            </label>
+                            <label class="filter-option">
+                                <input type="checkbox" value="elite" checked>
+                                <span>精英系列 Elite</span>
+                                <span class="filter-count">(4)</span>
+                            </label>
+                            <label class="filter-option">
+                                <input type="checkbox" value="classic" checked>
+                                <span>经典系列 Classic</span>
+                                <span class="filter-count">(3)</span>
+                            </label>
+                            <label class="filter-option">
+                                <input type="checkbox" value="custom" checked>
+                                <span>定制服务</span>
+                                <span class="filter-count">(2)</span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <div class="filter-group">
+                        <h3 class="filter-title">应用场景</h3>
+                        <div class="filter-options">
+                            <label class="filter-option">
+                                <input type="checkbox" value="commercial" checked>
+                                <span>商业应用</span>
+                                <span class="filter-count">(6)</span>
+                            </label>
+                            <label class="filter-option">
+                                <input type="checkbox" value="home" checked>
+                                <span>家用系列</span>
+                                <span class="filter-count">(4)</span>
+                            </label>
+                            <label class="filter-option">
+                                <input type="checkbox" value="industrial" checked>
+                                <span>工业级</span>
+                                <span class="filter-count">(3)</span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <div class="filter-group">
+                        <h3 class="filter-title">价格区间</h3>
+                        <div class="filter-options">
+                            <label class="filter-option">
+                                <input type="checkbox" value="0-5000" checked>
+                                <span>¥5,000以下</span>
+                                <span class="filter-count">(2)</span>
+                            </label>
+                            <label class="filter-option">
+                                <input type="checkbox" value="5000-10000" checked>
+                                <span>¥5,000 - ¥10,000</span>
+                                <span class="filter-count">(4)</span>
+                            </label>
+                            <label class="filter-option">
+                                <input type="checkbox" value="10000-15000" checked>
+                                <span>¥10,000 - ¥15,000</span>
+                                <span class="filter-count">(5)</span>
+                            </label>
+                            <label class="filter-option">
+                                <input type="checkbox" value="15000+" checked>
+                                <span>¥15,000以上</span>
+                                <span class="filter-count">(3)</span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <div class="filter-group">
+                        <h3 class="filter-title">特性标签</h3>
+                        <div class="filter-tags">
+                            <button class="filter-tag active">全部</button>
+                            <button class="filter-tag">热销</button>
+                            <button class="filter-tag">新品</button>
+                            <button class="filter-tag">推荐</button>
+                            <button class="filter-tag">环保</button>
+                            <button class="filter-tag">节能</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="products-main">
+                    <div class="products-toolbar">
+                        <div class="search-box">
+                            <input type="text" placeholder="搜索产品名称、型号或特性..." class="search-input">
+                            <button class="search-submit">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <circle cx="11" cy="11" r="8"></circle>
+                                    <path d="m21 21-4.35-4.35"></path>
+                                </svg>
+                            </button>
+                        </div>
+                        <div class="toolbar-actions">
+                            <div class="view-toggle">
+                                <button class="view-btn active" data-view="grid">
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <rect x="3" y="3" width="7" height="7"></rect>
+                                        <rect x="14" y="3" width="7" height="7"></rect>
+                                        <rect x="14" y="14" width="7" height="7"></rect>
+                                        <rect x="3" y="14" width="7" height="7"></rect>
+                                    </svg>
+                                </button>
+                                <button class="view-btn" data-view="list">
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <line x1="8" y1="6" x2="21" y2="6"></line>
+                                        <line x1="8" y1="12" x2="21" y2="12"></line>
+                                        <line x1="8" y1="18" x2="21" y2="18"></line>
+                                        <line x1="3" y1="6" x2="3.01" y2="6"></line>
+                                        <line x1="3" y1="12" x2="3.01" y2="12"></line>
+                                        <line x1="3" y1="18" x2="3.01" y2="18"></line>
+                                    </svg>
+                                </button>
+                            </div>
+                            <select id="sortSelect" class="sort-select">
+                                <option value="default">默认排序</option>
+                                <option value="price-asc">价格从低到高</option>
+                                <option value="price-desc">价格从高到低</option>
+                                <option value="name">名称排序</option>
+                                <option value="newest">最新上架</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="results-info">
+                        <span>共找到 <strong>14</strong> 款产品</span>
+                    </div>
+
+                    <div class="product-grid products-grid">
+                        <div class="product-card" data-category="pro" data-price="12999">
+                            <div class="product-image-wrapper">
+                                <div class="product-thumb product-1"></div>
+                                <div class="product-overlay">
+                                    <button class="btn-view">查看详情</button>
+                                </div>
+                                <label class="compare-checkbox-wrapper">
+                                    <input type="checkbox" class="compare-checkbox" data-product-id="1">
+                                    <span>对比</span>
+                                </label>
+                            </div>
+                            <div class="product-info">
+                                <span class="product-tag">热销</span>
+                                <h3 class="product-name">旗舰系列 Pro X1</h3>
+                                <p class="product-model">型号：PRO-X1-2026</p>
+                                <p class="product-desc">全新一代旗舰产品，搭载最新AI技术，智能互联</p>
+                                <div class="product-features">
+                                    <span class="feature-tag">AI智能</span>
+                                    <span class="feature-tag">5G连接</span>
+                                </div>
+                                <div class="product-meta">
+                                    <span class="product-price">¥12,999</span>
+                                    <button class="btn-quick">快速询价</button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="product-card" data-category="pro" data-price="14999">
+                            <div class="product-image-wrapper">
+                                <div class="product-thumb product-2"></div>
+                                <div class="product-overlay">
+                                    <button class="btn-view">查看详情</button>
+                                </div>
+                                <label class="compare-checkbox-wrapper">
+                                    <input type="checkbox" class="compare-checkbox" data-product-id="2">
+                                    <span>对比</span>
+                                </label>
+                            </div>
+                            <div class="product-info">
+                                <span class="product-tag new">新品</span>
+                                <h3 class="product-name">旗舰系列 Pro X2</h3>
+                                <p class="product-model">型号：PRO-X2-2026</p>
+                                <p class="product-desc">升级版旗舰，更强大的性能和更长的续航</p>
+                                <div class="product-features">
+                                    <span class="feature-tag">高性能</span>
+                                    <span class="feature-tag">长续航</span>
+                                </div>
+                                <div class="product-meta">
+                                    <span class="product-price">¥14,999</span>
+                                    <button class="btn-quick">快速询价</button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="product-card" data-category="elite" data-price="8599">
+                            <div class="product-image-wrapper">
+                                <div class="product-thumb product-3"></div>
+                                <div class="product-overlay">
+                                    <button class="btn-view">查看详情</button>
+                                </div>
+                                <label class="compare-checkbox-wrapper">
+                                    <input type="checkbox" class="compare-checkbox" data-product-id="3">
+                                    <span>对比</span>
+                                </label>
+                            </div>
+                            <div class="product-info">
+                                <span class="product-tag">推荐</span>
+                                <h3 class="product-name">精英系列 Elite E1</h3>
+                                <p class="product-model">型号：ELT-E1-2026</p>
+                                <p class="product-desc">专业级性能，满足严苛需求，性价比之选</p>
+                                <div class="product-features">
+                                    <span class="feature-tag">专业级</span>
+                                    <span class="feature-tag">高性价比</span>
+                                </div>
+                                <div class="product-meta">
+                                    <span class="product-price">¥8,599</span>
+                                    <button class="btn-quick">快速询价</button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="product-card" data-category="elite" data-price="9999">
+                            <div class="product-image-wrapper">
+                                <div class="product-thumb product-1"></div>
+                                <div class="product-overlay">
+                                    <button class="btn-view">查看详情</button>
+                                </div>
+                                <label class="compare-checkbox-wrapper">
+                                    <input type="checkbox" class="compare-checkbox" data-product-id="4">
+                                    <span>对比</span>
+                                </label>
+                            </div>
+                            <div class="product-info">
+                                <span class="product-tag">热销</span>
+                                <h3 class="product-name">精英系列 Elite E2</h3>
+                                <p class="product-model">型号：ELT-E2-2026</p>
+                                <p class="product-desc">增强版精英系列，更多功能选择</p>
+                                <div class="product-features">
+                                    <span class="feature-tag">多功能</span>
+                                    <span class="feature-tag">可扩展</span>
+                                </div>
+                                <div class="product-meta">
+                                    <span class="product-price">¥9,999</span>
+                                    <button class="btn-quick">快速询价</button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="product-card" data-category="classic" data-price="5999">
+                            <div class="product-image-wrapper">
+                                <div class="product-thumb product-2"></div>
+                                <div class="product-overlay">
+                                    <button class="btn-view">查看详情</button>
+                                </div>
+                                <label class="compare-checkbox-wrapper">
+                                    <input type="checkbox" class="compare-checkbox" data-product-id="5">
+                                    <span>对比</span>
+                                </label>
+                            </div>
+                            <div class="product-info">
+                                <span class="product-tag">推荐</span>
+                                <h3 class="product-name">经典系列 Classic C1</h3>
+                                <p class="product-model">型号：CLS-C1-2026</p>
+                                <p class="product-desc">经典设计，历久弥新，入门首选</p>
+                                <div class="product-features">
+                                    <span class="feature-tag">经典设计</span>
+                                    <span class="feature-tag">入门首选</span>
+                                </div>
+                                <div class="product-meta">
+                                    <span class="product-price">¥5,999</span>
+                                    <button class="btn-quick">快速询价</button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="product-card" data-category="classic" data-price="7299">
+                            <div class="product-image-wrapper">
+                                <div class="product-thumb product-3"></div>
+                                <div class="product-overlay">
+                                    <button class="btn-view">查看详情</button>
+                                </div>
+                                <label class="compare-checkbox-wrapper">
+                                    <input type="checkbox" class="compare-checkbox" data-product-id="6">
+                                    <span>对比</span>
+                                </label>
+                            </div>
+                            <div class="product-info">
+                                <span class="product-tag new">新品</span>
+                                <h3 class="product-name">经典系列 Classic C2</h3>
+                                <p class="product-model">型号：CLS-C2-2026</p>
+                                <p class="product-desc">经典升级版，保留经典设计的同时增加新功能</p>
+                                <div class="product-features">
+                                    <span class="feature-tag">升级版</span>
+                                    <span class="feature-tag">新功能</span>
+                                </div>
+                                <div class="product-meta">
+                                    <span class="product-price">¥7,299</span>
+                                    <button class="btn-quick">快速询价</button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="product-card" data-category="pro" data-price="16999">
+                            <div class="product-image-wrapper">
+                                <div class="product-thumb product-1"></div>
+                                <div class="product-overlay">
+                                    <button class="btn-view">查看详情</button>
+                                </div>
+                                <label class="compare-checkbox-wrapper">
+                                    <input type="checkbox" class="compare-checkbox" data-product-id="7">
+                                    <span>对比</span>
+                                </label>
+                            </div>
+                            <div class="product-info">
+                                <span class="product-tag">推荐</span>
+                                <h3 class="product-name">旗舰系列 Pro Max</h3>
+                                <p class="product-model">型号：PRO-MAX-2026</p>
+                                <p class="product-desc">顶级配置，极致性能，为专业人士打造</p>
+                                <div class="product-features">
+                                    <span class="feature-tag">顶级配置</span>
+                                    <span class="feature-tag">极致性能</span>
+                                </div>
+                                <div class="product-meta">
+                                    <span class="product-price">¥16,999</span>
+                                    <button class="btn-quick">快速询价</button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="product-card" data-category="elite" data-price="7999">
+                            <div class="product-image-wrapper">
+                                <div class="product-thumb product-2"></div>
+                                <div class="product-overlay">
+                                    <button class="btn-view">查看详情</button>
+                                </div>
+                                <label class="compare-checkbox-wrapper">
+                                    <input type="checkbox" class="compare-checkbox" data-product-id="8">
+                                    <span>对比</span>
+                                </label>
+                            </div>
+                            <div class="product-info">
+                                <span class="product-tag">热销</span>
+                                <h3 class="product-name">精英系列 Elite Lite</h3>
+                                <p class="product-model">型号：ELT-LITE-2026</p>
+                                <p class="product-desc">轻量级精英系列，便携高效</p>
+                                <div class="product-features">
+                                    <span class="feature-tag">轻量级</span>
+                                    <span class="feature-tag">便携</span>
+                                </div>
+                                <div class="product-meta">
+                                    <span class="product-price">¥7,999</span>
+                                    <button class="btn-quick">快速询价</button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="product-card" data-category="custom" data-price="19999">
+                            <div class="product-image-wrapper">
+                                <div class="product-thumb product-3"></div>
+                                <div class="product-overlay">
+                                    <button class="btn-view">查看详情</button>
+                                </div>
+                                <label class="compare-checkbox-wrapper">
+                                    <input type="checkbox" class="compare-checkbox" data-product-id="9">
+                                    <span>对比</span>
+                                </label>
+                            </div>
+                            <div class="product-info">
+                                <span class="product-tag">定制</span>
+                                <h3 class="product-name">企业定制方案</h3>
+                                <p class="product-model">型号：CUSTOM-ENT-2026</p>
+                                <p class="product-desc">根据企业需求量身定制，专属解决方案</p>
+                                <div class="product-features">
+                                    <span class="feature-tag">专属定制</span>
+                                    <span class="feature-tag">企业级</span>
+                                </div>
+                                <div class="product-meta">
+                                    <span class="product-price">¥19,999</span>
+                                    <button class="btn-quick">快速询价</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="pagination">
+                        <button class="pagination-btn prev" disabled>上一页</button>
+                        <div class="pagination-numbers">
+                            <button class="pagination-number active">1</button>
+                            <button class="pagination-number">2</button>
+                            <button class="pagination-number">3</button>
+                            <span class="pagination-dots">...</span>
+                            <button class="pagination-number">5</button>
+                        </div>
+                        <button class="pagination-btn next">下一页</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="compare-bar">
+            <div class="container">
+                <div class="compare-bar-content">
+                    <span class="compare-info">已选择 <strong class="compare-count">0</strong> 个产品进行对比</span>
+                    <button class="btn-primary compare-btn" disabled>开始对比</button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>关于我们</h4>
+                    <ul>
+                        <li><a href="index.html#about">品牌故事</a></li>
+                        <li><a href="#">资质证书</a></li>
+                        <li><a href="#">合作伙伴</a></li>
+                        <li><a href="#">加入我们</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>产品中心</h4>
+                    <ul>
+                        <li><a href="products.html">旗舰系列</a></li>
+                        <li><a href="products.html">精英系列</a></li>
+                        <li><a href="products.html">经典系列</a></li>
+                        <li><a href="#">定制服务</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>客户服务</h4>
+                    <ul>
+                        <li><a href="index.html#contact">联系我们</a></li>
+                        <li><a href="#">常见问题</a></li>
+                        <li><a href="#">售后服务</a></li>
+                        <li><a href="#">技术支持</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>订阅动态</h4>
+                    <p>订阅我们的邮件，获取最新产品信息和优惠活动</p>
+                    <form class="subscribe-form">
+                        <input type="email" placeholder="输入您的邮箱">
+                        <button type="submit" class="btn-small">订阅</button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 BRAND. All rights reserved.</p>
+                <div class="footer-links">
+                    <a href="#">隐私政策</a>
+                    <a href="#">使用条款</a>
+                    <a href="#">网站地图</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <div class="chat-widget">
+        <button class="chat-toggle">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+            </svg>
+        </button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
